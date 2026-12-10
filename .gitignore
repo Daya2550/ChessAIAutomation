@@ -1,0 +1,18 @@
+# Virtual environment & Python caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build & distribution artifacts
+build/
+dist/
+*.spec
+Launch_*.bat
+
+# Local runtime state & browser profile
+.chrome_profile/
+bridge/
+
+# Large Stockfish binary (install locally via README instructions)
+stockfish/
