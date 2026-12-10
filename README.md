@@ -70,3 +70,4 @@ play/
 - Does not bypass CAPTCHAs or anti-bot checks.
 - Do not use automation in competitive rated online games where prohibited by platform rules.
 "# ChessAIAutomation" 
+"# ChessAutomation" 
